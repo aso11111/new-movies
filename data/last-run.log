@@ -1,3 +1,4 @@
-tmdb: 143 digital dates: 98 physical: 92 arabic overview: 126
-quiet hours (Riyadh 5:00): 5 notifications waiting
-movies: 155 imdb ids: 150 rated: 145 with cast: 143
+FAIL https://v2.sg.media-imdb.com/suggestion/%D9%88/%D9%88%D9%86%D9%83%D8%A7.json HTTP Error 404: Not Found
+tmdb: 148 digital dates: 97 physical: 100 arabic overview: 136
+quiet hours (Riyadh 1:00): 13 notifications waiting
+movies: 161 imdb ids: 153 rated: 148 with cast: 147

@@ -1,5 +1,5 @@
-FAIL https://v2.sg.media-imdb.com/suggestion/%D8%B3/%D8%B3%D9%88%D9%86%D9%8A%D9%83%203%20%D8%A7%D9%84%D9%81%D9%8A%D9%84%D9%85 HTTP Error 404: Not Found
+FAIL https://v2.sg.media-imdb.com/suggestion/%D9%83/%D9%83%D9%84%D8%A7%D9%8A%D9%81%D9%8A%D8%B3.json HTTP Error 404: Not Found
 FAIL https://api.themoviedb.org/3/movie/1814888?language=ar-SA&append_to_response=release_dates&api_key=6810507e671a33b13d9f6 HTTP Error 404: Not Found
-tmdb: 139 digital dates: 89 physical: 89 arabic overview: 122
+tmdb: 148 digital dates: 96 physical: 90 arabic overview: 125
 notifications sent: 8 pending: 3
-movies: 150 imdb ids: 143 rated: 139 with cast: 138
+movies: 155 imdb ids: 150 rated: 148 with cast: 147

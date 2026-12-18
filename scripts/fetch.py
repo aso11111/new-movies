@@ -21,6 +21,11 @@ FEEDS = {
 }
 
 
+def redact(url):
+    """Hide secrets (e.g. the TMDB api_key) before a URL is printed to the public log."""
+    return re.sub(r"(api_key=)[^&\s]*", r"\1***", url)
+
+
 def get(url, data=None, headers=None, tries=3):
     h = {"User-Agent": UA, "Accept": "application/json"}
     h.update(headers or {})
@@ -31,7 +36,7 @@ def get(url, data=None, headers=None, tries=3):
                 return json.loads(r.read().decode("utf-8"))
         except Exception as e:  # noqa
             if i == tries - 1:
-                print("FAIL", url[:120], e)
+                print("FAIL", redact(url)[:120], e)
                 return None
             time.sleep(2 + i * 3)
 

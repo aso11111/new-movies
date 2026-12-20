@@ -1,4 +1,4 @@
 FAIL https://v2.sg.media-imdb.com/suggestion/%D9%83/%D9%83%D9%84%D8%A7%D9%8A%D9%81%D9%8A%D8%B3.json HTTP Error 404: Not Found
-tmdb: 143 digital dates: 100 physical: 101 arabic overview: 129
-notifications sent: 7 pending: 0
-movies: 158 imdb ids: 146 rated: 144 with cast: 143
+tmdb: 143 digital dates: 101 physical: 98 arabic overview: 131
+notifications sent: 4 pending: 0
+movies: 156 imdb ids: 148 rated: 145 with cast: 143

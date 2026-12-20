@@ -1,4 +1,4 @@
 FAIL https://v2.sg.media-imdb.com/suggestion/%D9%83/%D9%83%D9%84%D8%A7%D9%8A%D9%81%D9%8A%D8%B3.json HTTP Error 404: Not Found
-tmdb: 144 digital dates: 96 physical: 96 arabic overview: 129
-quiet hours (Riyadh 7:00): 2 notifications waiting
-movies: 157 imdb ids: 150 rated: 147 with cast: 145
+tmdb: 143 digital dates: 100 physical: 101 arabic overview: 129
+notifications sent: 7 pending: 0
+movies: 158 imdb ids: 146 rated: 144 with cast: 143

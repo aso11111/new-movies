@@ -1,5 +1,4 @@
 FAIL https://v2.sg.media-imdb.com/suggestion/%D9%83/%D9%83%D9%84%D8%A7%D9%8A%D9%81%D9%8A%D8%B3.json HTTP Error 404: Not Found
-FAIL https://api.themoviedb.org/3/movie/1814888?language=ar-SA&append_to_response=release_dates&api_key=*** HTTP Error 404: Not Found
-tmdb: 154 digital dates: 95 physical: 103 arabic overview: 135
-quiet hours (Riyadh 1:00): 6 notifications waiting
-movies: 163 imdb ids: 158 rated: 156 with cast: 156
+tmdb: 154 digital dates: 91 physical: 101 arabic overview: 134
+quiet hours (Riyadh 8:00): 5 notifications waiting
+movies: 166 imdb ids: 161 rated: 160 with cast: 156

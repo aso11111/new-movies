@@ -1,6 +1,4 @@
 FAIL https://v2.sg.media-imdb.com/suggestion/%D9%83/%D9%83%D9%84%D8%A7%D9%8A%D9%81%D9%8A%D8%B3.json HTTP Error 404: Not Found
-FAIL https://v2.sg.media-imdb.com/suggestion/%D8%A7/%D8%A7%D9%84%D9%82%D8%B7%20%D8%B0%D9%88%20%D8%A7%D9%84%D9%82%D8%A8%D8%B9% HTTP Error 404: Not Found
-FAIL https://v2.sg.media-imdb.com/suggestion/%D8%B3/%D8%B3%D9%88%D9%86%D9%8A%D9%83%203%20%D8%A7%D9%84%D9%81%D9%8A%D9%84%D9%85 HTTP Error 404: Not Found
-tmdb: 138 digital dates: 86 physical: 90 arabic overview: 126
-notifications sent: 3 pending: 0
-movies: 152 imdb ids: 138 rated: 141 with cast: 137
+tmdb: 145 digital dates: 91 physical: 91 arabic overview: 134
+notifications sent: 6 pending: 0
+movies: 157 imdb ids: 147 rated: 149 with cast: 146
